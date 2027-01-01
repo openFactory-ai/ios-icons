@@ -25,6 +25,9 @@ OpenFactory changes, January 2027, all made by `phone-layer.py`:
   the original did not cover were added.
 - Links that pointed nowhere and the prebuilt icon cache were removed.
 
+If you like the artwork, support its author through the
+[PlagueSur project](https://github.com/PlagaMedicum/PlagueSur-icon-theme).
+
 To take a newer PlagueSur release, copy it over this tree and run
 `python3 phone-layer.py` again.
 
