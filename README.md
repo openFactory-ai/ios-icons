@@ -1,75 +1,48 @@
-### Support me!
+# iOS-style icon theme
 
-👋🤠 Hey, fellow wanderer! I have done a lot of work here, so you can show your appreciation for it and motivate me for further improvements by making a donation (any amount will be appreciated)!
+OpenFactory's iOS-style icon set for phone and desktop builds: about 2,700 app
+icons on rounded tiles, plus folders, file types, devices and status icons, in
+the standard freedesktop icon theme layout.
 
-[![Donate using Liberapay](https://img.shields.io/badge/Liberapay-F6C915?style=for-the-badge&logo=liberapay&logoColor=black)](https://liberapay.com/buljion) [![Donate using Ko-fi](https://img.shields.io/badge/Ko--fi-FF6433?style=for-the-badge&logo=ko-fi&logoColor=black)](https://ko-fi.com/buljion)
+![Phone home screens with the icon theme](preview.png)
 
-# PlagueSur icon theme
+Wallpapers in the preview: Waterfall and Orionids by Krystian Zajdel, KDE Plasma
+wallpapers, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-Transform your Linux desktop into a sleek and modern interface reminiscent of iOS or Android with the PlagueSur Icon Pack. My goal is simple: to provide users with a visually stunning and intuitive icon set that enhances usability and aesthetics across all Linux desktop environments.
+## What it is based on
 
-![Icon theme preview](./icon-theme-preview.png)
+The artwork is [PlagueSur](https://github.com/PlagaMedicum/PlagueSur-icon-theme)
+by Aliaksandr Kliujeŭ at revision `651dc7f0`, itself based on
+[WhiteSur](https://github.com/vinceliuice/WhiteSur-icon-theme) by Vince Liuice.
+The first commit is an unchanged copy. `AUTHORS` names everyone whose work is
+included, and `README.plaguesur.md` is the original readme.
 
-![New device icons](./new-device-icons.png)
+OpenFactory changes, January 2027, all made by `phone-layer.py`:
 
-![Fixed dark-theme miniatures and no more Apple branding](./diff.png)
+- Camera and Files tiles drawn for this theme.
+- The apps of Phosh and Plasma Mobile (calls, messages, contacts, photos, camera,
+  files, music, settings and others) use one matching set of tiles, and names
+  the original did not cover were added.
+- Links that pointed nowhere and the prebuilt icon cache were removed.
 
-![Better XFCE](./xfce.png)
+To take a newer PlagueSur release, copy it over this tree and run
+`python3 phone-layer.py` again.
 
-![Screenshot](./screen.jpg)
+## Use it
 
-## What is my goal
-
-Disclaimer: **my work is based on the other nice people's work**. Sorry if my comparisons with other icon-packs look disrespectful, I really appreciate the contribution of every creator out there.
-Let's make our desktops prettier!
-
-I want to bring iOS or Android like experience in desktop icons at any Linux DE.
-
-### Key principles:
-- **Distinctive and Contrasting:** Each icon is crafted with easy recognition and contrast in mind.
-- **Optimized for Any Resolution:** From high-density displays to standard resolutions, the icons maintain their clarity and crispness across various screen sizes.
-- **Expressive and Minimalistic:** Balance between expressiveness and minimalism, eliminating clutter and enhancing focus.
-- **Aesthetically-Balanced:** The icon pack is designed to deliver a harmonious and visually pleasing experience, elevating the look and feel of the user's desktop environment.
-- **Neutral and Thematically Universal:** No unnecessary embellishments and distracting visuals. The icons maintain a neutral and thematically universal design, suitable for any user preference or desktop theme.
-
-To achieve these effects, my icon pack also needs to cover as many icon
-variations as possible, and sometimes they can be not ideal in realization.
-So I'm open for your contributions, let's make Linux look consistent and modern!
-
-I am not a fan of big corporations, so I'll prefer to avoid some corporate branding where it is not needed.
-
-I've been also inspired by the Apple's
-[Human interface guidelines](https://developer.apple.com/design/human-interface-guidelines).
-[These tips](https://lawsofux.com/) also helped me.
-
-## Differentiation from Other Icon Packs
-
-- More icons. Some icons were fixed or redrawn completely to fit general style.
-- No unnecessary Apple branding. It was replaced with Tux logo.
-- More compatibility with dark colour scheme.
-
-## Installation
-
-### Manual installation from the repo
+Install this directory as `/usr/share/icons/iOS-Inspired`, keep `LICENSE` and
+`AUTHORS` with it, and select `iOS-Inspired` as the icon theme:
 
 ```bash
-git clone https://github.com/PlagaMedicum/PlagueSur-icon-theme.git ~/.local/share/icons/PlagueSur
+gsettings set org.gnome.desktop.interface icon-theme iOS-Inspired   # GNOME, Phosh
+kwriteconfig6 --file kdeglobals --group Icons --key Theme iOS-Inspired # Plasma, Plasma Mobile
 ```
 
-Then go to the Appearance settings and choose the **PlagueSur** icon theme. Enjoy!
+Phosh, Plasma Mobile, GNOME, KDE Plasma and Xfce read this format. Android does
+not: an Android phone needs an icon pack app and a launcher that accepts one.
 
-## TODO
+## License
 
-- Fix colours and styles of some symbolic and low-res icons.
-- Fix some little issues in high-res icons.
-- Change resolutions of some icons (mostly in apps/scalable).
-- Add light-themes support.
-- Improve folders colour options.
-
-Optional:
-- Create some guidelines.
-- Make Tux logo more distinguishable for low-res.
-
-## Contribution
-
-**If you found problem or want to contribute, feel free to open an issue, write some comment or create a PR!**
+[GPL-3.0](LICENSE), like the original. App names and logos belong to their
+owners and identify their apps. This theme is not made or endorsed by Apple;
+iOS is a trademark of Cisco, used by Apple under license.

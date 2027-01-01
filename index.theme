@@ -1,6 +1,6 @@
 [Icon Theme]
-Name=PlagueSur
-Comment=Nice dark icon theme, extending the WhiteSur theme with no redundant Apple branding and more nice icons.
+Name=iOS-Inspired
+Comment=iOS-style icons for phones and desktops, based on PlagueSur
 Inherits=hicolor
 Example=folder
 
